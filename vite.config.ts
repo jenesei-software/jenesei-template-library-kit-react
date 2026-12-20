@@ -38,6 +38,7 @@ export default defineConfig(() => {
           sizesBackgroundTransparent: sizesBackgroundTransparent,
           sizesBackgroundWhite: sizesBackgroundWhite,
           sizesFavicon: sizesFavicon,
+          faviconFileName: 'icon-64x64-favicon.ico',
         }),
       isStorybook &&
         pluginUpdateReadmePD({

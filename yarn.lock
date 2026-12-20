@@ -564,11 +564,12 @@
   resolved "https://registry.yarnpkg.com/@jenesei-software/jenesei-library-log/-/jenesei-library-log-2.0.0.tgz#6179e9f1b394bfc10a6818f95df844ab240bbc31"
   integrity sha512-IPVeF5NXxVeuOPmKdjf/M5eAj+ru/gU6MQNBMoTJlFJqm/bOFjl9JabnDEVNNa4BzZspmC68zvY2QUnRlc3Olw==
 
-"@jenesei-software/jenesei-plugin-vite@^2.5.0":
-  version "2.5.0"
-  resolved "https://registry.yarnpkg.com/@jenesei-software/jenesei-plugin-vite/-/jenesei-plugin-vite-2.5.0.tgz#2fe4fff324eac70c54686bae1e0ffaa6846c5d05"
-  integrity sha512-as2Z4Bui4h3T/0G3vPHBzp0Mz0NBBvrzHt+TRXfhL5QFZycSdTR6n3SFUmWQx4uC0RNplQLnST/R0gFsD2clqg==
+"@jenesei-software/jenesei-plugin-vite@3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@jenesei-software/jenesei-plugin-vite/-/jenesei-plugin-vite-3.1.0.tgz#e9499efe25e139b5d498a6272f476693f0bc2c0f"
+  integrity sha512-p1KZiYHZMKPSwS6RtBqEdGQYWrth26I8XPUKcwUDMRlQpA25frBJOYGIgVSmzw7od2k85Ol+JdSgG8usKuJq0w==
   dependencies:
+    "@jenesei-software/jenesei-library-log" "^2.0.0"
     sharp "^0.34.5"
 
 "@joshwooding/vite-plugin-react-docgen-typescript@^0.7.0":
